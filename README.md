@@ -1,3 +1,6 @@
+<img width="1568" height="523" alt="image" src="https://github.com/user-attachments/assets/16c3e119-639e-4405-8d3d-8e4bfbe4832a" />
+
+
 # Salut, moi c'est Younes 👋
 
 Étudiant en 2e année de Bachelor Informatique à **Epitech Paris**. Full-stack, IA et cybersécurité.
