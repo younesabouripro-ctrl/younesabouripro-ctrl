@@ -19,7 +19,7 @@
 | [Job Aggregator](https://github.com/younesabouripro-ctrl/jobaggregator) | Offres d'emploi avec matching sémantique | Next.js, Python, Docker |
 | [The K](https://github.com/younesabouripro-ctrl/2dgame) | RPG au tour par tour | Java, JavaFX |
 | [Cvrie](https://github.com/younesabouripro-ctrl/cvrie) | Détection de pneumonie et tri des urgences | Python, CNN, NLP |
-| [CodeName](https://github.com/younesabouripro-ctrl/llm-prompt-injection-lab) | Agent LLM durci contre les prompt injections | Ollama, Sécurité IA |
+| [CodeName](https://github.com/younesabouripro-ctrl/codename) | Agent LLM durci contre les prompt injections | Ollama, Sécurité IA |
 | [Hack Juice](https://github.com/younesabouripro-ctrl/hack_juice) | Challenges de sécurité web | OWASP Juice Shop |
 | [NextBuy](https://github.com/younesabouripro-ctrl/nextbuy) | Segmentation clients et achats récurrents | Python, Data |
 | [ELIZA](https://github.com/younesabouripro-ctrl/eliza) | Chatbot IA | JavaScript, Mistral |
