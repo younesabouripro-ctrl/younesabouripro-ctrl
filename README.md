@@ -7,7 +7,7 @@
 
 🔎 **Je cherche un stage de 4 à 6 mois à partir de février/mars 2027.**
 
-[LinkedIn](https://linkedin.com/in/younes-abouri) · [younesabouripro@gmail.com](mailto:younesabouripro@gmail.com)
+[Portfolio](https://younesabouripro-ctrl.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/younes-abouri) · [younesabouripro@gmail.com](mailto:younesabouripro@gmail.com)
 
 ## 🚀 Mes projets
 | Projet | Description | Technos |
